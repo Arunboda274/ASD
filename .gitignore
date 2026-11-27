@@ -1,0 +1,62 @@
+# NeuroVision AI — Root .gitignore
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+neuro/backend/.venv/
+.venv/
+venv/
+env/
+
+# ── Environment files ─────────────────────────────────────────────────────────
+.env
+neuro/backend/.env
+neuro/frontend/.env
+# Keep examples in git
+!.env.example
+!neuro/backend/.env.example
+!neuro/frontend/.env.example
+
+# ── Node / frontend ───────────────────────────────────────────────────────────
+node_modules/
+neuro/frontend/node_modules/
+neuro/frontend/dist/
+neuro/frontend/.vite/
+
+# ── Storage — uploaded/generated files (too large for git) ────────────────────
+neuro/backend/storage/uploads/*
+neuro/backend/storage/reports/*
+neuro/backend/storage/images/*
+# Keep directory structure
+!neuro/backend/storage/uploads/.gitkeep
+!neuro/backend/storage/reports/.gitkeep
+!neuro/backend/storage/images/.gitkeep
+
+# ── IMPORTANT: Keep the trained model ─────────────────────────────────────────
+# !neuro/backend/app/models_ml/triplanar_resnet50_asd.h5
+
+# ── IDEs / OS ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/

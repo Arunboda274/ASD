@@ -1,0 +1,50 @@
+# NeuroVision AI – Backend Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12
+
+# Database
+motor==3.6.0
+pymongo==4.10.1
+
+# Auth & security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt<4.1
+
+# Validation & settings
+pydantic==2.10.3
+pydantic-settings==2.6.1
+email-validator==2.2.0
+python-dotenv==1.0.1
+
+# fMRI / NIfTI processing
+nibabel==5.3.2
+numpy>=1.26,<2.1
+scipy==1.14.1
+scikit-image>=0.22,<0.25
+Pillow>=10.4,<11.1
+matplotlib>=3.9,<3.11
+
+# Computer vision (Grad-CAM overlay)
+opencv-python-headless>=4.10
+
+# AI/ML – TensorFlow/Keras (CPU build; model exported from TF 2.x / Keras 3.x)
+tensorflow-cpu==2.18.0
+keras>=3.6,<4
+
+# H5 model file support
+h5py>=3.10
+
+# PDF report generation
+reportlab>=4.2,<5
+
+# Optional: motion estimation QC (comment out if ANTsPy install fails)
+# antspyx>=0.5
+
+# Development helpers (not required at runtime)
+# pytest
+# httpx
